@@ -12,7 +12,7 @@ Everyone working in p471 gets access to a set of standard covariate variables th
 
 Please note that you are not obliged to use any/all of these covariates in analyses; nor are they particularly recommended – this depends on your analytic question and is up to you as a researcher. However, if you wish to include e.g., education/income covariates and are not opinionated about how these should be operationalised, we recommend using those in the covariate file for consistency and to allow us to restrict access to sensitive data sources to only those with a clear analytic need.
 
-The covariate file (v4) contains the following variables:
+The covariate file (v5) contains the following variables:
 
 | **Variable name** | **Source** | **Category** | **Description** |
 |---|---|---|---|

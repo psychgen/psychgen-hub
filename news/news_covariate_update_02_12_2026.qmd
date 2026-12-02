@@ -1,0 +1,8 @@
+---
+title: "Covariate file updated (v5)"
+format: html
+date: 12/02/2026
+date-format: full
+---
+
+Please use the updated version of the covariate file (v5) to avoid merge issues with other MoBa data caused by mis-coding of missing father IDs in prior versions.
