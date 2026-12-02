@@ -4,15 +4,12 @@ about:
   template: solana
   image: img/niph.jpg
   links:
-    - icon: twitter
-      text: twitter
-      href: https://x.com/PsychGenNIPH
     - icon: github
       text: Github
       href: https://github.com/psychgen
 ---
 
-The PsychGen Centre is an interdisciplinary research environment dedicated to advancing knowledge about mental health. To learn more about the PsychGen center, you can visit its [NIPH website](https://www.fhi.no/en/me/the-psychgen-centre-for-genetic-epidemiology-and-mental-health/).
+The PsychGen Centre is an interdisciplinary research environment dedicated to advancing knowledge about mental health. To learn more about PsychGen, you can visit our [NIPH website](https://www.fhi.no/en/me/the-psychgen-centre-for-genetic-epidemiology-and-mental-health/).
 
 ::: callout-important
 ## Contribute

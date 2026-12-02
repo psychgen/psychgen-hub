@@ -48,7 +48,7 @@ website:
       title: "Wiki"
       align: left
       contents:
-        - text: "Pipelines"
+        - text: "Overview"
           href: docs/psychgen_wiki/pipelines.qmd
         - "---"
         - text: "Onboarding"
@@ -122,6 +122,8 @@ website:
                   href: docs/psychgen_wiki/export_request.qmd
             - section: "Publication"
               contents:
+                - text: "Journal selection"
+                  href: docs/psychgen_wiki/pragmatic_oa_publishing.qmd
                 - text: "Checklist"
                   href: docs/psychgen_wiki/checklist.qmd
                 - text: "Reporting"

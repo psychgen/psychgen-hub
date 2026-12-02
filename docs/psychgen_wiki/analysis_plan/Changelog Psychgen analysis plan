@@ -1,5 +1,11 @@
 Changelog Psychgen analysis plan
 
+
+
+v7.2 (23.11.26; Laurie)
+
+- Updated location of version info; addition of LMR and KPR as potential data sources
+
 v7.1 (13.11.26; Laurie)
 
 - Updated covariate table with corrected variable names (_description_ variables) and description for sex_at_birth (covariate file now v4)

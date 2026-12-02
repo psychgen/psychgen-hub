@@ -1,0 +1,8 @@
+---
+title: "Exports unavailable 21 December-4 January"
+format: html
+date: 12/02/2026
+date-format: full
+---
+
+Exports from TSD will be unavailable over the Christmas holiday period. The last day for submitting an export request to be processed prior to this period of unavailability will be *14 December*.
