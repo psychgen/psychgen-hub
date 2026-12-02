@@ -1,6 +1,33 @@
 ---
-title: "Offboarding"
+title: "Closing or leaving a project"
 format: html
 ---
 
-Placeholder.
+Complete these steps when every publication from an analysis plan is published or abandoned. To leave a project that is still running, see [Leaving a project before it closes](#leaving).
+
+## When each paper is published
+
+1.  Report the paper in NVA (see [Reporting](ReportingCristin.qmd)).
+2.  Check that the scripts reproduce the published results without manual steps, so the results can be reproduced later if needed.
+3.  Update the README file in the project folder with the DOI, the script behind each result, the final analysis datasets, and the versions of phenotools and the data dictionary used.
+4.  Delete files that are not needed to reproduce the results, such as intermediate datasets and temporary files.
+
+Optional:
+
+- Share the scripts on GitHub or OSF (scripts leave TSD through the [export procedure](export_procedure.qmd) and should contain no data).
+- Add links to the publications in the [preregistration](preregistration.qmd).
+
+## When the project is finished
+
+5.  Move any project files in `data/durable/people` or on the `C:/` and `M:/` drive into the project folder, or delete them.
+6.  Tell the PsychGen contact person that the project is finished.
+
+## What happens next
+
+PsychGen archives the project folder with read only access and keeps it for 3 years, so results can be reproduced on request through the PsychGen contact person. Archived data cannot be used for new analyses; these need a new or amended [analysis plan](analysis_plan.qmd). TSD access ends unless the person has another approved project.
+
+## Leaving a project before it closes {#leaving}
+
+1.  Complete steps 2 to 5 for the work done so far.
+2.  Hand over the scripts, the README file and the analysis datasets to the person who continues the project.
+3.  Tell the PsychGen contact person. The analysis plan may need an amendment.

@@ -9,4 +9,4 @@ This wiki explains how to work with data in the PsychGen project p471. The pages
 - [Starting a project](start_toc.qmd): propose your project, find variables and preregister your analyses.
 - [Working on a project](working_toc.qmd): work in TSD and use the phenotypic and genetic data in p471.
 - [Exporting results and publishing](export_toc.qmd): get results out of TSD safely and prepare your publication.
-- [Offboarding](offboarding.qmd): \[\[CONFIRM: description\]\]
+- [Closing or leaving a project](offboarding.qmd): tidy up and archive your project when it ends, or hand it over if you leave.

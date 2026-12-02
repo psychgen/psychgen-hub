@@ -129,7 +129,7 @@ website:
                 - text: "Reporting"
                   href: docs/psychgen_wiki/ReportingCristin.qmd
         - "---"
-        - text: "Offboarding"
+        - text: "Closing or leaving a project"
           href: docs/psychgen_wiki/offboarding.qmd
         - "---"
         - section: "Other resources"
