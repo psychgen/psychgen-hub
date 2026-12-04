@@ -51,7 +51,7 @@ website:
         - text: "Overview"
           href: docs/psychgen_wiki/pipelines.qmd
         - "---"
-        - text: "Onboarding"
+        - text: "Before you start"
           href: docs/psychgen_wiki/onboarding.qmd
         - "---"
         - section: "Starting a project"
