@@ -1,6 +1,32 @@
 ---
-title: "Onboarding"
+title: "Before you start"
 format: html
 ---
 
-Placeholder.
+This page is for researchers who will work with data in p471, both PsychGen members and external collaborators. It lists the steps to take before you begin your analyses.
+
+## Plan your project
+
+1.  Request access to the [Data dictionary](../data_dictionary/index.qmd) and use it to find the variables you need.
+2.  Write an [analysis plan](analysis_plan.qmd) that lists these variables and send it to the PsychGen executive committee (EC). The EC assigns you a PsychGen contact person.
+
+## Get access to TSD
+
+3.  When your analysis plan is approved, you are reported to REK and set up as a TSD user if this has not been done before. This can take 4 to 8 weeks.
+4.  Complete the TSD onboarding with the TSD administrators at PsychGen.
+
+If you already have access to p471 from an earlier project, you can start as soon as your analysis plan is approved.
+
+## Set up your work in TSD
+
+5.  Log in to p471 and map the project drive (see [Basics](tsd_gettingstarted.qmd)).
+6.  Read the [code of conduct](data_gettingstarted.qmd) and the rules on [using TSD abroad](access_tsd.qmd).
+7.  Create your project folder from the PsychGen template (see [Setting up a project](analytic_project.qmd)).
+8.  If your analyses need more computing power, you can use Colossus (see [HPC](using_hpc.qmd)).
+
+## Who to contact
+
+* Your PsychGen contact person for any question about your project.
+* The data manager for questions about a specific tool, such as the Data dictionary. Use the contact options in the tool.
+
+When you are set up, go to [Working on a project](working_toc.qmd).
