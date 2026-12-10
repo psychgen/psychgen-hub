@@ -1,33 +1,39 @@
 ---
-title: "Getting started in project p471"
+title: "Code of conduct in project p471"
 ---
 
-We are several people working together on p471. In order for it to run as smooth as possible for everyone please read and adhere to the following:
+We are several people working together on p471. In order for it to run as smoothly as possible for everyone please read and adhere to the following:
 
 ::: callout-tip
 ### Code of conduct on p471
 
--   **Do not modify original files**
+- **Avoid over-using RAM on the virtual machines**
 
-    -   There are safeguards to keep you from modifying the original files, but please take care and avoid taking any chances
+  - Monitor your RAM usage via Task Manager every time you use TSD
+  - Any processes using \>30% available RAM on a machine for more than a few minutes should instead be run on the High Performance Computing (HPC) cluster to avoid causing issues for all users
 
--   **Release memory when not running analysis**
+- **Log out to release memory when not running analysis**
 
-    -   Close “R” or use the clean-up function to release memory to the rest of the users. Do this before you log out of the system.
+  - Close R, refresh R sessions or use the clean-up function gc() whenever possible to release memory to the rest of the users
+  - When you are done in TSD, you need to *actively log out* of the system via the start menu
 
--   **Do not request export of personal data**
+- **Do not modify original files**
 
-    -   We check all files as a safeguard, but it is your responsibility to check all the requested files for compliance. Personal data is all information on the individual level. This is (1) either results from completed analysis or raw data containing information on the individual. (2) All group data with fewer than ten (\<10) individuals are considered personal data. (3) Even personal data that is anonymised is considered personal data (this includes genetic data).
+  - There are safeguards to keep you from modifying the original files, but please take care and avoid taking any chances
 
--   **Importing data**
+- **Do not request export of personal data**
 
-    -   Import data to your own user folder. You can choose this from the drop-down menu when you import. Only import data you know it's legal to import and delete when no longer needed.
+  - We check all files as a safeguard, but it is your responsibility to check all the requested files for compliance. Personal data is all information on the individual level. This is (1) either results from completed analysis or raw data containing information on the individual. (2) All group data with fewer than ten (\<10) individuals are considered personal data. (3) Even personal data that is anonymised is considered personal data (this includes genetic data).
 
--   **Storage of your files**
+- **Importing data**
 
-    -   Keep all your files in the Project folder. That way we can get them out if you no longer have access to TSD at a later date.
+  - Import data to your own user folder. You can choose this from the drop-down menu when you import. Only import data you know it's legal to import and delete when no longer needed.
 
--   **Delete, delete, delete**
+- **Storage of your files**
 
-    -   Do not keep duplicates, delete exported files you have received, delete imported files you have moved or don’t need. We have limited space.
+  - Keep all your files in the Project folder. That way we can get them out if you no longer have access to TSD at a later date.
+
+- **Delete, delete, delete**
+
+  - Do not keep duplicates, delete exported files you have received, delete imported files you have moved or don’t need. We have limited space.
 :::
